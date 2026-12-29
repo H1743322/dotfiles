@@ -1,0 +1,7 @@
+Diagnostics:
+  UnusedIncludes: None
+---
+If:
+  PathMatch: '.*\.(cc|cpp|cxx|hh|hpp|hxx|C|H)$'
+CompileFlags:
+  Add: [-std=c++23]
