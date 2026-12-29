@@ -24,6 +24,6 @@ HISTFILESIZE=200000
 HISTCONTROL=ignoreboth:erasedups
 
 case "$PROMPT_COMMAND" in
-    *"history -a; history -n"*) ;;
-    *) PROMPT_COMMAND="${PROMPT_COMMAND:+$PROMPT_COMMAND; }history -a; history -n" ;;
+    *"history -a;"*) ;;
+    *) PROMPT_COMMAND="${PROMPT_COMMAND:+$PROMPT_COMMAND; }history -a;" ;;
 esac
